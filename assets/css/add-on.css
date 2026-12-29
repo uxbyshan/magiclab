@@ -1,0 +1,115 @@
+.fx-typewriter {
+  white-space: nowrap;
+}
+
+.fx-typewriter-text {
+  display: inline-block;
+  overflow: hidden;
+  vertical-align: bottom;
+  width: 0;
+  border-right: .12em solid var(--theme);
+  animation: type-erase 6s steps(8, end) infinite;
+	animation-delay: 2s;
+}
+
+.fx-typewriter-text::before {
+  content: "STRATEGY";
+  animation: change-word 6s step-end infinite;
+	animation-delay: 2s;
+}
+
+@keyframes type-erase {
+  0%       { width: 0; }
+  25%      { width: 8ch; }
+  40%      { width: 8ch; }
+  50%      { width: 0; }
+  50.01%   { width: 0; }
+  75%      { width: 8ch; }
+  90%      { width: 8ch; }
+  100%     { width: 0; }
+}
+
+@keyframes change-word {
+  0%, 50% {
+    content: "STRATEGY";
+  }
+  50%, 100% {
+    content: "CONTENT";
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fx-typewriter-text,
+  .fx-typewriter-text::before {
+    animation: none;
+  }
+
+  .fx-typewriter-text {
+    width: 8ch;
+    border-right: none;
+  }
+
+  .fx-typewriter-text::before {
+    content: "STRATEGY";
+  }
+}
+
+
+
+
+.fx-typewriter2 {
+	font: 600 24px/1.2;
+  white-space: nowrap;
+}
+
+.fx-typewriter-text2 {
+  display: inline-block;
+  overflow: hidden;
+  vertical-align: bottom;
+  width: 0;
+  border-right: .12em solid var(--theme);
+  animation: type-erase2 6s steps(8, end) infinite;
+	animation-delay: 2s;
+}
+
+.fx-typewriter-text2::before {
+  content: "STRATEGY";
+  animation: change-word2 6s step-end infinite;
+	animation-delay: 2s;
+}
+
+@keyframes type-erase2 {
+  0%       { width: 0; }
+  25%      { width: 5ch; }
+  40%      { width: 5ch; }
+  50%      { width: 0; }
+  50.01%   { width: 0; }
+  75%      { width: 9ch; }
+  90%      { width: 9ch; }
+  100%     { width: 0; }
+}
+
+@keyframes change-word2 {
+  0%, 50% {
+    content: "SELLS.";
+  }
+  50%, 100% {
+    content: "CONVERTS.";
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fx-typewriter-text2,
+  .fx-typewriter-text2::before {
+    animation: none;
+  }
+
+  .fx-typewriter-text2 {
+    width: 9ch;
+    border-right: none;
+  }
+
+  .fx-typewriter-text2::before {
+    content: "SELLS.";
+  }
+}
